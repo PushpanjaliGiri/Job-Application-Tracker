@@ -1,0 +1,16 @@
+USE job_tracker_db;
+SELECT DATABASE() AS active_database, @@port AS server_port, VERSION() AS mysql_version;
+SHOW TABLES;
+
+SELECT TABLE_NAME, COLUMN_NAME, CONSTRAINT_NAME,
+       REFERENCED_TABLE_NAME, REFERENCED_COLUMN_NAME
+FROM information_schema.KEY_COLUMN_USAGE
+WHERE TABLE_SCHEMA = DATABASE()
+  AND TABLE_NAME IN ('users', 'job_applications', 'interviews', 'notifications')
+  AND (CONSTRAINT_NAME = 'PRIMARY' OR REFERENCED_TABLE_NAME IS NOT NULL)
+ORDER BY TABLE_NAME, COLUMN_NAME;
+
+SHOW CREATE TABLE users;
+SHOW CREATE TABLE job_applications;
+SHOW CREATE TABLE interviews;
+SHOW CREATE TABLE notifications;
