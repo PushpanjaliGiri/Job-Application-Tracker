@@ -1,0 +1,52 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore Job Application Tracker and learn how to track job applications, schedule interviews and review your progress locally.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Job Application Tracker</title>
+<link rel="icon" href="./images/folder.svg">
+<link rel="stylesheet" href="./css/style.css">
+<script defer src="./site.js"></script>
+</head>
+<body class="preview">
+<button id="shade" aria-label="Close navigation"></button>
+<aside id="sidebar">
+  <a class="brand" href="#home"><i data-icon="applications"></i>Job Application<br>Tracker</a>
+  <nav aria-label="Sections"></nav>
+  <small>Static preview</small>
+</aside>
+<div class="workspace">
+  <header>
+    <button class="mobile" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false" data-icon="menu"></button>
+    <strong>Job Application Tracker</strong>
+    <div class="actions"><a href="#setup">Run locally</a></div>
+  </header>
+  <main tabindex="-1">
+    <section class="hero" id="home">
+      <div>
+        <span class="eyebrow">Job Application Tracker · Static preview</span>
+        <h1>Your job search,<br><em>organized.</em></h1>
+        <p>Track applications, schedule interviews and see how your search is progressing. Signing in and managing records require the local app.</p>
+        <div class="actions"><a class="btn" href="#dashboard">Explore features</a><a href="#setup">Local setup</a></div>
+      </div>
+      <img src="./images/folder.svg" alt="">
+    </section>
+    <section id="feature" hidden></section>
+    <section class="panel" id="setup" hidden>
+      <h1>Run locally</h1>
+      <p>Accounts, saved applications, reminders and analytics require Spring Boot and MySQL on your computer.</p>
+      <ol>
+        <li>Install JDK 25, Maven and MySQL 8 on Windows.</li>
+        <li>Download the project and create the <code>job_tracker_db</code> database in MySQL.</li>
+        <li>Run <code>start.ps1</code> in PowerShell from the project folder. Enter database credentials only in the local Windows prompt.</li>
+        <li>Open <code>localhost:8092</code> in your browser to register or sign in.</li>
+      </ol>
+      <div class="actions"><a class="btn" href="https://github.com/PushpanjaliGiri/Job-Application-Tracker#run-locally-on-windows">Full setup guide</a><a href="#home">Back home</a></div>
+    </section>
+    <section class="cards" aria-label="Explore features"></section>
+  </main>
+</div>
+</body>
+</html>

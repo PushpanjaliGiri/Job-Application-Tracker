@@ -2,6 +2,14 @@
 
 Track job applications from the first saved listing to an offer. A responsive dashboard combines an interview calendar, follow-up reminders and analytics in one local Spring Boot application. Each account starts with an empty workspace.
 
+[Explore the public preview](https://pushpanjaligiri.github.io/Job-Application-Tracker/) ? [Run the full application locally](#run-locally-on-windows)
+
+## GitHub Pages
+
+The public site is a static feature guide. Sign-in, application records, calendar editing, notifications and analytics require the local Spring Boot server and MySQL. The preview has no credential fields or API connection.
+
+[GitHub Actions](.github/workflows/pages.yml) publishes the two files in `pages/`, the shared stylesheet and the folder illustration when those files change on `main`. All asset links are relative to the project site. After installing the browser test dependency below, run `node tests/pages.cjs` for an isolated preview check or `node tests/pages.cjs --live` for the deployed site.
+
 ## Features
 
 - **Applications** — Save company, role, salary, location, posting link, dates and notes. Search by company, role or location and filter by status.

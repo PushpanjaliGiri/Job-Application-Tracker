@@ -124,3 +124,16 @@ dialog .actions{margin-top:22px;justify-content:flex-end}
  .days button{font-size:11px;padding:1px;border-radius:4px}
  header strong{display:none}
 }
+
+/* Public preview layout */
+.preview main:focus{outline:none}
+.preview [hidden]{display:none}
+.preview .cards{margin-top:32px}
+.preview .panel{overflow-wrap:anywhere}
+.preview .panel h1{margin:12px 0 22px}
+.preview .panel h2{margin:24px 0 4px}
+.preview .panel p{max-width:68ch}
+.preview li{margin-bottom:12px}
+.preview ol{padding-left:22px}
+.preview .panel .actions{margin-top:24px}
+.preview .hero .actions{flex-wrap:wrap}
